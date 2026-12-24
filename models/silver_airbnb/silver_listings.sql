@@ -8,4 +8,4 @@ SELECT
     price AS price_str,
     created_at,
     updated_at
-FROM DEV.BRONZE_AIRBNB.src_listings
+FROM {{source('airbnb','listings')}}

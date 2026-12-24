@@ -4,4 +4,4 @@ SELECT
     is_superhost,
     created_at,
     updated_at
-FROM {{sources('airbnb','hosts')}}
+FROM {{source('airbnb','hosts')}}

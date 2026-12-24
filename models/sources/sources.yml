@@ -1,6 +1,6 @@
 
-Sources:
-  - name: gold_airbnb
+sources:
+  - name: airbnb
     schema: bronze_airbnb
 
     tables: 

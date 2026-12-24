@@ -4,4 +4,4 @@ SELECT
     reviewer_name,
     comments AS review_text,
     sentiment AS review_sentiment
-FROM DEV.BRONZE_AIRBNB.src_reviews
+FROM {{source('airbnb','reviews')}}
